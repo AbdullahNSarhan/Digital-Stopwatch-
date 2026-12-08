@@ -1,0 +1,17 @@
+# Editor / IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Temporary and generated files
+*.log
+*.tmp
+*.bak
+*.dbk
+*.orig
+
+# OS files
+.DS_Store
+Thumbs.db
